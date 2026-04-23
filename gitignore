@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded datasets (CIFAR-10 is ~170 MB, don't commit it)
+data/
+*.tar.gz
+
+# Large run artifacts — keep one committed set in results/, don't commit checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
